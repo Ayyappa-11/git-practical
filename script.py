@@ -1,4 +1,2 @@
-name = "Sri Ayyappa"
+name = "Sri"
 print("Hello", name)
-print("Welcome to Git!")
-a=4
